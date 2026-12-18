@@ -101,20 +101,20 @@ def embed_dataset(data_path: str = "data/enriched_openrouter.json") -> None:
         image = Image.open(item["image_path"]).convert("RGB")
         image_tensor = preprocess(image).unsqueeze(0).to(device)
 
-    with torch.no_grad():
-        image_vector = clip_model.encode_image(image_tensor).cpu().numpy()[0].tolist() # type: ignore
-
-        image_collection.add(
-            ids=[f"img_{doc_id}"],
-            documents=[document],  # Optional but useful for debugging
-            embeddings=[image_vector],
-            metadatas=[
-                {
-                    "image_path": item["image_path"],
-                    "defect": item["defect"],
-                }
-            ],
-        )
+        with torch.no_grad():
+            image_vector = clip_model.encode_image(image_tensor).cpu().numpy()[0].tolist() # type: ignore
+    
+            image_collection.add(
+                ids=[f"img_{doc_id}"],
+                documents=[document],  # Optional but useful for debugging
+                embeddings=[image_vector],
+                metadatas=[
+                    {
+                        "image_path": item["image_path"],
+                        "defect": item["defect"],
+                    }
+                ],
+            )
 
 
 if __name__ == "__main__":
