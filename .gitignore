@@ -231,3 +231,4 @@ db/test1/39c84442-4629-4fe4-9c85-c736bd31d2a0/header.bin
 db/test1/39c84442-4629-4fe4-9c85-c736bd31d2a0/length.bin
 db/test1/39c84442-4629-4fe4-9c85-c736bd31d2a0/link_lists.bin
 data/enriched_openrouter1.json
+frontend/node_modules
