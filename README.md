@@ -6,9 +6,8 @@
 
 ## Table of Contents
 
-1. [Overview](#overview)
-2. [Problem & Target Audience](#problem--target-audience)
-3. [Relevance to SECO](#relevance-to-seco)
+2. [Overview](#overview)
+3. [Problem & Target Audience](#problem--target-audience)
 4. [Key Features](#key-features)
 5. [Data Sources](#data-sources)
 6. [Architecture](#architecture)
@@ -59,21 +58,6 @@ Construction inspectors and quality assurance teams face several challenges:
 - **Quality assurance managers** who oversee inspection reports and documentation
 - **Project engineers** who need historical defect analysis for decision-making
 - **Construction companies** seeking to standardize inspection protocols
-
----
-
-## Relevance to SECO
-
-SECO, in this case, can leverage this Building Intelligence AI tool to:
-
-1. **Standardize quality control** across multiple projects and teams
-2. **Reduce inspection time** by automating report generation (time savings expected within seconds)
-3. **Improve consistency** by basing decisions on historical data, not individual experience
-4. **Build institutional knowledge** by accumulating defect cases into a searchable database
-5. **Competitive advantage** through faster, more thorough inspections at lower cost
-6. **Risk mitigation** by ensuring no defect classification is missed or underestimated
-
-The system aligns with SECO as a service provider and **data-driven inspection authority** with quantifiable quality.
 
 ---
 
